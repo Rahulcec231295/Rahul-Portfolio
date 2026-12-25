@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rahul's developer portfolio">
+
+  <title>Rahul | Frontend Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+
+      <a class="logo" href="#home">Rahul<span></span></a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        aria-label="Open navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero section container" id="home">
+
+      <div class="hero-copy">
+
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          AVAILABLE FOR LEARNING & OPPORTUNITIES
+        </p>
+
+        <h1>
+        Hi, I'm Rahul.<br>
+      <span class="gradient-text typing-text" id="typing-text">
+      I build for the web.
+      </span>
+        </h1>
+
+        <p class="hero-lead">
+          A Computer Science engineering student focused on creating
+          clean, responsive and useful web experiences.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="btn btn-primary" href="#projects">
+            Explore my work <span>↗</span>
+          </a>
+
+          <a class="btn btn-secondary" href="#contact">
+            Let's connect
+          </a>
+
+          <a class="btn btn-secondary"
+             href="resume/resume.pdf"
+             download>
+            Download Resume ↓
+          </a>
+
+        </div>
+
+        <div class="social-links">
+
+          <a href="https://github.com/Rahulcec231295"
+             target="_blank" rel="noreferrer">
+            GitHub ↗
+          </a>
+
+          <a href="https://www.linkedin.com/in/rahul-396199308"
+             target="_blank" rel="noreferrer">
+            LinkedIn ↗
+          </a>
+
+        </div>
+      </div>
+
+      <!-- PERSONAL PHOTO -->
+      <div class="hero-art profile-photo">
+        <img src="images/Rahul.jpg.JPG"
+             alt="Rahul - Frontend Developer">
+      </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section container" id="about">
+
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+        <h2>
+          Curious mind.<br>
+          <span class="gradient-text">Practical builder.</span>
+        </h2>
+      </div>
+
+      <div class="about-grid">
+
+        <p class="about-main">
+          I'm pursuing a Bachelor of Engineering in Computer Science
+          at Chandigarh Engineering College, Landran. I enjoy learning
+          how websites work and turning ideas into simple,
+          user-friendly experiences.
+        </p>
+
+        <div class="about-note">
+          <span class="note-icon">✳</span>
+
+          <p>
+            Currently strengthening my frontend fundamentals while
+            exploring Python and machine learning through hands-on projects.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section container" id="skills">
+
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I WORK WITH</p>
+        <h2>Skills & tools</h2>
+      </div>
+
+      <div class="skill-grid">
+
+        <div class="skill-card">
+          <span>01</span>
+          <h3>Frontend</h3>
+          <p>HTML · CSS · JavaScript · React basics</p>
+        </div>
+
+        <div class="skill-card">
+          <span>02</span>
+          <h3>Programming</h3>
+          <p>Python · C++ · Data Structures basics</p>
+        </div>
+
+        <div class="skill-card">
+          <span>03</span>
+          <h3>Database</h3>
+          <p>SQL · SQLite</p>
+        </div>
+
+        <div class="skill-card">
+          <span>04</span>
+          <h3>Exploring</h3>
+          <p>Machine Learning · Git · GitHub</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section container" id="projects">
+
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2>Projects I've built</h2>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card featured-project">
+
+          <div class="project-top">
+            <span class="project-number">01 / MACHINE LEARNING</span>
+            <span class="project-symbol">✦</span>
+          </div>
+
+          <h3>SpamGuard AI</h3>
+
+          <p>
+            A machine-learning application that classifies message
+            text as spam or legitimate using TF-IDF and
+            Multinomial Naive Bayes.
+          </p>
+
+          <div class="tags">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>Scikit-learn</span>
+            <span>SQLite</span>
+          </div>
+
+          <a href="https://spamguard-ai-5ytf.onrender.com"
+             target="_blank" rel="noreferrer">
+            View deployed app ↗
+          </a>
+
+        </article>
+
+        <article class="project-card">
+
+          <div class="project-top">
+            <span class="project-number">02 / WEB DEVELOPMENT</span>
+            <span class="project-symbol">⌘</span>
+          </div>
+
+          <h3>Employee Attendance System</h3>
+
+          <p>
+            A web project concept for employee check-in,
+            check-out and attendance tracking with separate
+            employee and admin workflows.
+          </p>
+
+          <div class="tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>SQL</span>
+          </div>
+
+          <span class="project-status">Project in development</span>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SPAMGUARD AI LIVE CHECKER -->
+    <section class="section container" id="demo">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">TRY THE LIVE MODEL</p>
+        <h2>SpamGuard AI checker</h2>
+
+        <p class="section-intro">
+          Enter a message below. This checker sends it to the
+          SpamGuard AI service hosted on Render.
+        </p>
+
+      </div>
+
+      <div class="checker-card">
+
+        <form id="predict-form">
+
+          <label for="email_text">Message to analyze</label>
+
+          <textarea
+            id="email_text"
+            name="email_text"
+            maxlength="8000"
+            placeholder="Paste an email or message here..."
+            required
+          ></textarea>
+
+          <div class="checker-meta">
+            <span id="char-count">0 / 8000</span>
+            <span>Do not enter private or sensitive information.</span>
+          </div>
+
+          <div class="checker-actions">
+
+            <button class="btn btn-primary"
+                    id="check-btn" type="submit">
+              Check message <span>→</span>
+            </button>
+
+            <!-- SPAM SAMPLE BUTTON -->
+            <button class="btn btn-secondary"
+                    id="sample-spam" type="button">
+              Try spam sample
+            </button>
+
+            <!-- LEGITIMATE / HAM SAMPLE BUTTON -->
+            <button class="btn btn-secondary"
+                    id="sample-ham" type="button">
+              Try legitimate sample
+            </button>
+
+            <button class="text-button"
+                    id="clear-btn" type="button">
+              Clear
+            </button>
+
+          </div>
+
+        </form>
+
+        <!-- RESULT SECTION -->
+        <div class="checker-result" id="checker-result"
+             aria-live="polite">
+
+          <div class="result-empty" id="result-placeholder">
+            <span class="result-icon">✧</span>
+            <h3>Waiting for a message</h3>
+            <p>Your classification will appear here.</p>
+          </div>
+
+          <div id="result-body" class="hidden">
+
+            <p class="eyebrow">MODEL RESULT</p>
+
+            <div id="result-badge" class="result-badge"></div>
+
+            <p id="result-confidence" class="confidence"></p>
+
+            <div class="meter">
+              <div id="confidence-meter"></div>
+            </div>
+
+            <p id="result-explanation" class="result-explanation"></p>
+
+          </div>
+
+          <p id="result-error" class="error-message hidden"></p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section container contact-section" id="contact">
+
+      <div>
+
+        <p class="eyebrow">GET IN TOUCH</p>
+
+        <h2>
+          Have an idea?<br>
+          <span class="gradient-text">Let's connect.</span>
+        </h2>
+
+        <p class="section-intro">
+          I'm interested in learning, collaborating and exploring
+          opportunities in web development.
+        </p>
+
+      </div>
+
+      <div class="contact-links">
+
+        <a href="mailto:rahulsura485@gmail.com">
+          rahulsura485@gmail.com ↗
+        </a>
+
+        <a href="https://www.linkedin.com/in/rahul-396199308"
+           target="_blank" rel="noreferrer">
+          Connect on LinkedIn ↗
+        </a>
+
+        <a href="https://github.com/Rahulcec231295"
+           target="_blank" rel="noreferrer">
+          Find me on GitHub ↗
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container">
+
+      <a class="logo" href="#home">Rahul<span></span></a>
+
+      <p>
+        Designed and built with curiosity.
+        © <span id="year"></span> Rahul
+      </p>
+
+      <a href="#home">Back to top ↑</a>
+
+    </div>
+
+  </footer>
+
+  <!-- Back to Top Button -->
+<button id="back-to-top" title="Back to top" aria-label="Back to top">
+    ↑
+</button>
+
+</body>
+</html>

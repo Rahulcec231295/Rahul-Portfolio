@@ -1,0 +1,43 @@
+h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;letter-spacing:-.045em}.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:60px;padding-top:85px}.hero h1{font-size:clamp(3rem,6vw,5.4rem);margin:22px 0}.hero-lead,.section-intro{max-width:590px;color:#aab6d1;font-size:1.1rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}.social-links{display:flex;gap:24px;color:#9eacd0;font-size:.9rem}.hero-art{position:relative;min-height:370px;display:grid;place-items:center}.art-glow{position:absolute;width:280px;height:280px;background:#596eff;filter:blur(110px);opacity:.28}.code-window{position:relative;width:min(100%,430px);padding:0 25px 25px;background:#111c35;border:1px solid #344263;border-radius:17px;box-shadow:0 25px 90px #0008;transform:rotate(2deg)}.window-top{height:52px;display:flex;align-items:center;gap:7px;border-bottom:1px solid #293653;margin-bottom:20px;color:#8090b5;font-size:.75rem}.window-top i{width:8px;height:8px;border-radius:50%;background:#fa8b9a}.window-top i:nth-child(2){background:#f5ce79}.window-top i:nth-child(3){background:#6cddb1}.window-top span{margin-left:auto}.code-window pre{white-space:pre-wrap;color:#dce5ff;font: .9rem/1.9 monospace}.code-window b{color:#9aabff}.code-window em{color:#7fe1c5;font-style:normal}.code-window strong{color:#f2c58a}.floating-tag{position:absolute;padding:10px 15px;border:1px solid #46557a;border-radius:10px;background:#172440;box-shadow:0 10px 30px #0005;font-size:.8rem}.tag-one{top:28px;right:0}.tag-two{bottom:35px;left:0}.section-heading{margin-bottom:38px}.section-heading h2,.contact-section h2{font-size:clamp(2.3rem,4vw,3.6rem);margin-bottom:14px}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:start}.about-main{font-size:1.35rem;color:#d5ddf1;max-width:680px}.about-note{padding:24px;border:1px solid #2d3a59;background:#111b32;border-radius:14px;color:#aebbd8}.note-icon{color:#a99aff;font-size:1.5rem}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill-card,.project-card{padding:25px;border:1px solid #2b3857;border-radius:16px;background:linear-gradient(145deg,#121e38,#0e172c)}.skill-card>span,.project-number{font-size:.72rem;color:#8f9fc5;letter-spacing:.1em}.skill-card h3{font-size:1.25rem;margin:30px 0 8px}.skill-card p,.project-card p{color:#aab6d1;font-size:.93rem}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project-card{min-height:300px;display:flex;flex-direction:column;align-items:flex-start}.project-top{width:100%;display:flex;justify-content:space-between}.project-symbol{font-size:1.4rem;color:#9baeff}.project-card h3{font-size:1.8rem;margin:28px 0 12px}.project-card>a{color:#aebaff;font-weight:700;margin-top:auto}.project-status{color:#92a0c1;font-size:.85rem;margin-top:auto}.featured-project{background:radial-gradient(circle at 90% 10%,#394b8a55,transparent 45%),#121e38}.checker-card{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;padding:24px;border:1px solid #34415f;border-radius:18px;background:#111b32}.checker-card label{display:block;font-weight:700;margin-bottom:10px}.checker-card textarea{width:100%;min-height:190px;resize:vertical;padding:16px;color:#edf1ff;background:#0b1428;border:1px solid #34415f;border-radius:11px;outline:none}.checker-card textarea:focus{border-color:#91a5ff;box-shadow:0 0 0 3px #8299ff22}.checker-meta{display:flex;justify-content:space-between;gap:12px;color:#8290b0;font-size:.75rem;margin:9px 0 18px}.checker-actions{display:flex;align-items:center;flex-wrap:wrap;gap:9px}.checker-actions .btn{font-size:.85rem;padding:10px 13px}.checker-result{min-height:290px;padding:24px;border:1px solid #2b3857;border-radius:13px;background:#0c152a;display:flex;align-items:center;justify-content:center}.result-empty{text-align:center;color:#94a2c2}.result-icon{font-size:2.5rem;color:#a6b3ff}.result-empty h3{color:#e8edff;margin:12px 0}.result-badge{display:inline-block;padding:8px 15px;border-radius:30px;font-weight:800;background:#26375a;color:#dce5ff}.result-badge.spam{background:#542b40;color:#ffb4c3}.result-badge.ham{background:#17483f;color:#9bf0d2}.confidence{margin:16px 0 8px;color:#b7c3de}.meter{height:8px;background:#26324d;border-radius:20px;overflow:hidden}.meter div{height:100%;width:0;background:linear-gradient(90deg,#8299ff,#65dfc2);transition:width .4s}.result-explanation{margin-top:18px;color:#b3bfd9}.error-message{color:#ff9eae}.contact-section{display:grid;grid-template-columns:1fr .8fr;gap:50px;align-items:center}.contact-links{display:flex;flex-direction:column;gap:17px;color:#bdc9e5}.contact-links a{padding:15px 0;border-bottom:1px solid #2a3652}.contact-links a:hover{color:#a9b8ff}@media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px;padding-top:65px}.hero-art{min-height:330px}.skill-grid{grid-template-columns:repeat(2,1fr)}.checker-card{grid-template-columns:1fr}.about-grid,.contact-section{grid-template-columns:1fr}}@media(max-width:600px){.hero{min-height:auto}.hero h1{font-size:3.1rem}.hero-art{min-height:290px}.code-window{padding-inline:16px}.code-window pre{font-size:.75rem}.tag-one{right:-5px}.tag-two{left:-5px}.skill-grid,.project-grid{grid-template-columns:1fr}.checker-card{padding:14px}.checker-meta{flex-direction:column}.checker-actions .btn{width:100%}}
+
+/* ===== PERSONAL PROFILE PHOTO ===== */
+
+.hero-art.profile-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 420px;
+  background: transparent;
+}
+
+.profile-photo img {
+  width: 340px;
+  height: 400px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 28px;
+  border: 3px solid rgba(139, 108, 255, 0.65);
+  box-shadow:
+    0 0 30px rgba(79, 140, 255, 0.20),
+    0 0 65px rgba(139, 108, 255, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile-photo img:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 0 40px rgba(79, 140, 255, 0.35),
+    0 0 80px rgba(139, 108, 255, 0.25);
+}
+
+@media (max-width: 768px) {
+  .hero-art.profile-photo {
+    min-height: 320px;
+  }
+
+  .profile-photo img {
+    width: 250px;
+    height: 300px;
+  }
+}
